@@ -1,0 +1,55 @@
+=========================================
+         AI CHEMISTRY TOOLKIT v1.0
+=========================================
+
+1. Molarity Calculator
+2. Density Calculator
+3. Percentage Calculator
+4. pH Calculator
+5. Dilution Calculator
+6. Ideal Gas Law
+7. Gas Density
+8. Mole Calculator
+9. Stoichiometry
+10. Unit Converter
+11. Save Results
+12. View History
+13. Exit
+
+=========================================
+AI_Chemistry_Toolkit/
+│
+├── main.py
+├── chemistry.py
+├── calculator.py
+├── unit_converter.py
+├── stoichiometry.py
+├── history.py
+├── utils.py
+├── requirements.txt
+├── README.md
+│
+├── data/
+│     history.txt
+│
+└── images/
+      logo.png
+while True:
+
+    print("\n========== AI CHEMISTRY TOOLKIT ==========")
+
+    print("1. Molarity Calculator")
+    print("2. Density Calculator")
+    print("3. Percentage Calculator")
+    print("4. pH Calculator")
+    print("5. Dilution Calculator")
+    print("6. Ideal Gas Law")
+    print("7. Gas Density")
+    print("8. Mole Calculator")
+    print("9. Stoichiometry")
+    print("10. Unit Converter")
+    print("11. Save Results")
+    print("12. View History")
+    print("13. Exit")
+
+    choice = input("Enter Choice : ")
